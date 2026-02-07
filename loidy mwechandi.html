@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Loidy Mwechandi</title>
+
+    <style>
+        /* Global Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: #2c3e50;
+            color: #70d80f;
+            text-align: center;
+            padding: 30px 20px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        /* Fade Animation */
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(-20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Main Layout */
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            animation: scaleUp 1s ease;
+        }
+
+        /* Scale animation */
+        @keyframes scaleUp {
+            0% { transform: scale(0.9); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Profile Image */
+        img {
+            border-radius: 50%;
+            width: 220px;
+            height: 220px;
+            display: block;
+            margin: 15px auto;
+            border: 4px solid #2c3e50;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #70d80f;
+        }
+
+        /* Section titles */
+        h2 {
+            color: #2c3e50;
+            border-left: 5px solid #70d80f;
+            padding-left: 10px;
+            margin-top: 25px;
+        }
+
+        /* Lists */
+        ul {
+            padding-left: 20px;
+            margin-top: 8px;
+        }
+
+        /* Hover highlight on list items */
+        ul li {
+            padding: 5px 0;
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        ul li:hover {
+            color: #70d80f;
+            transform: translateX(5px);
+        }
+
+        /* Contact links */
+        a {
+            color: #3498db;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            color: #70d80f;
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: #70d80f;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            main {
+                padding: 15px;
+            }
+            img {
+                width: 180px;
+                height: 180px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h3>Welcome to My Personal Website</h3>
+        <p>Hello! I'm <strong>Loidy Mwechandi</strong>, a passionate computer & electronic engineer, learner, and aspiring web developer from Zimbabwe.</p>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        
+        <img src="assets/image/image2.jpg" alt="Profile Photo">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am currently studying web development and enjoy exploring how technology improves daily life.
+                I love learning new skills, building creative projects, and helping others understand technology.
+            </p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>Web Development Course</strong> – Learnio Academy (2025)</li>
+                <p>Currently ongoing. The course is challenging but exciting.</p>
+
+                <li><strong>O' Level</strong> – Chipadze High School (2018–2021)</li>
+                <p>Completed my high school education at Chipadze.</p>
+
+                <li><strong>College</strong> – Zimbabwe Innovation Technology Development Trust</li>
+                <p>Studied Android App Development, Computer Engineering, and Electronic Engineering.</p>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>Electronic Engineering (Level 1)</li>
+                <li>Sketchware App Development</li>
+                <li>Teamwork & Communication</li>
+            </ul>
+        </section>
+
+        <section id="hobbies">
+            <h2>Hobbies & Interests</h2>
+            <ul>
+                <li>Music Production</li>
+                <li>Film Making & Editing</li>
+                <li>Coding</li>
+                <li>Watching TV Series</li>
+                <li>Playing Rugby</li>
+                <li>Exploring new tech</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Email: <a href="mailto:mwechandiloidy@gmail.com">mwechandiloidy@gmail.com</a></p>
+            <p>Phone: +263 782 695 678</p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Loidy Mwechandi. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
